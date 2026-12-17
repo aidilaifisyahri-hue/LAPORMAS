@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="siaga_surface">#F4F7FB</color>
+    <color name="siaga_surface_elevated">#FFFFFF</color>
+    <color name="siaga_brand">#1657C1</color>
+    <color name="siaga_on_brand">#FFFFFF</color>
+    <color name="siaga_header_subtitle">#DBEAFE</color>
+    <color name="siaga_brand_wave">#FDE68A</color>
+    <color name="siaga_accent">#92400E</color>
+
+    <color name="siaga_ink_primary">#0B2F6D</color>
+    <color name="siaga_ink_secondary">#334155</color>
+    <color name="siaga_ink_muted">#475569</color>
+    <color name="siaga_border">#64748B</color>
+
+    <color name="siaga_button_primary">#1657C1</color>
+    <color name="siaga_on_button_primary">#FFFFFF</color>
+    <color name="siaga_chip_surface">#EEF5FF</color>
+
+    <color name="siaga_nav_surface">#FFFFFF</color>
+    <color name="siaga_nav_indicator">#D9E8FD</color>
+    <color name="siaga_nav_active">#0B2F6D</color>
+    <color name="siaga_nav_inactive">#475569</color>
+
+    <color name="siaga_status_waiting_bg">#FEF3C7</color>
+    <color name="siaga_status_waiting_fg">#92400E</color>
+    <color name="siaga_status_verified_bg">#DBEAFE</color>
+    <color name="siaga_status_verified_fg">#1E40AF</color>
+    <color name="siaga_status_process_bg">#FFEDD5</color>
+    <color name="siaga_status_process_fg">#9A3412</color>
+    <color name="siaga_status_resolved_bg">#D1FAE5</color>
+    <color name="siaga_status_resolved_fg">#065F46</color>
+    <color name="siaga_status_rejected_bg">#FEE2E2</color>
+    <color name="siaga_status_rejected_fg">#991B1B</color>
+
+    <color name="siaga_error_surface">#FEF2F2</color>
+    <color name="siaga_error_ink">#991B1B</color>
+    <color name="siaga_error_border">#B91C1C</color>
+
+    <!-- LAPORMAS 1:1 Beranda Palette -->
+    <color name="lapormas_bg_page">#F7F9FF</color>
+    <color name="lapormas_surface">#FFFFFF</color>
+    <color name="lapormas_border">#E2E8F0</color>
+    <color name="lapormas_divider">#E6EAF0</color>
+    <color name="lapormas_brand_blue">#1565C0</color>
+    <color name="lapormas_hero_blue">#004D99</color>
+    <color name="lapormas_hero_icon_box">#0D5CB0</color>
+    <color name="lapormas_hero_line">#558DC8</color>
+    <color name="lapormas_hero_subtitle">#DCE9F7</color>
+    <color name="lapormas_icon_box_bg">#ECF4FF</color>
+    <color name="lapormas_info_box_bg">#F2F7FD</color>
+    <color name="lapormas_ink_primary">#182330</color>
+    <color name="lapormas_ink_secondary">#5A6572</color>
+    <color name="lapormas_ink_muted">#5F6B7A</color>
+    <color name="lapormas_warning_orange">#EF6C00</color>
+    <color name="lapormas_warning_pill_bg">#FFF3E0</color>
+    <color name="lapormas_warning_pill_fg">#EF6C00</color>
+    <color name="lapormas_summary_wait_bg">#FFF4D6</color>
+    <color name="lapormas_summary_wait_icon">#F9A825</color>
+    <color name="lapormas_summary_info_bg">#E0F4F6</color>
+    <color name="lapormas_summary_info_icon">#00838F</color>
+    <color name="lapormas_badge_wait_bg">#FFF4D6</color>
+    <color name="lapormas_badge_wait_fg">#D97706</color>
+    <color name="lapormas_badge_process_bg">#F1E5F7</color>
+    <color name="lapormas_badge_process_fg">#7B1FA2</color>
+    <color name="lapormas_badge_done_bg">#E3F4E5</color>
+    <color name="lapormas_badge_done_fg">#2E7D32</color>
+    <color name="lapormas_nav_pill_bg">#D6E3FF</color>
+    <color name="lapormas_nav_active_ink">#001B3D</color>
+    <color name="lapormas_nav_inactive_ink">#4B5563</color>
+    <color name="lapormas_nav_fab_bg">#1666C0</color>
+    <color name="lapormas_notif_dot">#D33030</color>
+
+    <!-- LAPORMAS Laporan Saya Tokens -->
+    <color name="lapormas_offline_banner_bg">#334155</color>
+    <color name="lapormas_offline_action">#93C5FD</color>
+    <color name="lapormas_chip_inactive_bg">#EEF4FC</color>
+    <color name="lapormas_chip_inactive_fg">#475569</color>
+    <color name="lapormas_badge_verified_bg">#E0EDFF</color>
+    <color name="lapormas_badge_verified_fg">#1565C0</color>
+    <color name="lapormas_skeleton_start">#E2ECFB</color>
+    <color name="lapormas_skeleton_end">#F1F6FE</color>
+    <color name="lapormas_illus_circle_bg">#EBF3FE</color>
+    <color name="lapormas_auth_banner_bg">#E6F0FD</color>
+    <color name="lapormas_auth_error">#DC2626</color>
+
+    <!-- LAPORMAS Splash 1:1 Tokens -->
+    <color name="lapormas_splash_bg">#004D99</color>
+    <color name="lapormas_splash_navy_dark">#091124</color>
+    <color name="lapormas_splash_royal_blue">#1967D2</color>
+    <color name="lapormas_splash_mas_blue">#3B82F6</color>
+    <color name="lapormas_splash_tagline">#CBD5E1</color>
+    <color name="lapormas_splash_card_bg">#FFFFFF</color>
+    <color name="lapormas_splash_halo">#18FFFFFF</color>
+    <color name="lapormas_splash_wave">#14FFFFFF</color>
+    <color name="lapormas_splash_title">#FFFFFF</color>
+    <color name="lapormas_splash_subtitle">#E3F0FF</color>
+    <color name="lapormas_splash_bar">#E3F0FF</color>
+    <color name="lapormas_splash_version">#BAD2EC</color>
+
+    <!-- LAPORMAS Detail Laporan Tokens -->
+    <color name="lapormas_detail_rejected_bg">#FEE2E2</color>
+    <color name="lapormas_detail_rejected_fg">#B91C1C</color>
+    <color name="lapormas_detail_advice_bg">#ECF4FF</color>
+    <color name="lapormas_detail_advice_title">#1565C0</color>
+    <color name="lapormas_detail_advice_body">#334155</color>
+    <color name="lapormas_detail_timeline_done">#BBF7D0</color>
+    <color name="lapormas_detail_timeline_active">#E9D5FF</color>
+    <color name="lapormas_detail_timeline_muted">#E2E8F0</color>
+    <color name="lapormas_detail_dots_pill">#66000000</color>
+
+    <!-- LAPORMAS Peringatan Dini Tokens -->
+    <color name="lapormas_warning_pill_bg_aa">#FFF4D6</color>
+    <color name="lapormas_warning_pill_fg_aa">#B45309</color>
+    <color name="lapormas_cta_blue">#1565C0</color>
+    <color name="lapormas_verified_pill_fg_aa">#1E6B29</color>
+    <color name="lapormas_need_info_card_bg">#E0F4F6</color>
+    <color name="lapormas_need_info_card_border">#A5E1E7</color>
+    <color name="lapormas_need_info_card_fg">#006978</color>
+
+    <!-- LAPORMAS Informasi Cuaca Tokens -->
+    <color name="lapormas_cuaca_hero_bg">#E5EFFC</color>
+    <color name="lapormas_cuaca_hero_divider">#CFE0F7</color>
+    <color name="lapormas_cuaca_hero_circle">#FFFFFF</color>
+    <color name="lapormas_cuaca_hourly_selected_bg">#E5EFFC</color>
+    <color name="lapormas_cuaca_hourly_selected_stroke">#3B82F6</color>
+    <color name="lapormas_cuaca_btn_stroke">#C2D4EC</color>
+</resources>

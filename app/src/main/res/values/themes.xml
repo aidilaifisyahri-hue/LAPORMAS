@@ -1,0 +1,41 @@
+<resources>
+    <style name="Base.Theme.Siaga" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/siaga_brand</item>
+        <item name="colorOnPrimary">@color/siaga_on_brand</item>
+        <item name="colorSurface">@color/siaga_surface</item>
+        <item name="colorOnSurface">@color/siaga_ink_primary</item>
+        <item name="android:windowBackground">@color/siaga_surface</item>
+    </style>
+
+    <style name="Theme.Siaga" parent="Base.Theme.Siaga">
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowContentTransitions">true</item>
+    </style>
+
+    <style name="SiagaOverlayDialogAnim">
+        <item name="android:windowEnterAnimation">@anim/anim_overlay_enter</item>
+        <item name="android:windowExitAnimation">@anim/anim_overlay_exit</item>
+    </style>
+
+    <style name="SiagaBottomSheetAnim">
+        <item name="android:windowEnterAnimation">@anim/anim_bottom_sheet_enter</item>
+        <item name="android:windowExitAnimation">@anim/anim_bottom_sheet_exit</item>
+    </style>
+
+    <style name="SiagaReducedDialogAnim">
+        <item name="android:windowEnterAnimation">@anim/anim_fade_enter_short</item>
+        <item name="android:windowExitAnimation">@anim/anim_fade_exit_short</item>
+    </style>
+
+    <style name="Theme.Siaga.Splash" parent="Theme.Siaga">
+        <item name="android:windowBackground">@color/lapormas_splash_navy_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="ShapeAppearance.Siaga.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

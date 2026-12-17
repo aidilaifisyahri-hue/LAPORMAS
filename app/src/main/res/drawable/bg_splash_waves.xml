@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="390dp"
+    android:height="884dp"
+    android:viewportWidth="390"
+    android:viewportHeight="884">
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,107 C90,115 160,125 220,108 C280,91 340,101 400,109"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,146 C90,153 160,166 220,148 C280,130 340,140 400,147"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,185 C90,190 160,206 220,188 C280,170 340,178 400,184"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,282 C95,286 155,266 220,259 C285,252 340,256 400,257"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,321 C95,324 155,309 220,299 C285,292 340,296 400,297"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M400,432 C365,392 290,382 240,418 C195,452 200,535 248,572 C296,608 365,595 400,552"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M400,456 C372,424 312,418 274,446 C238,472 242,530 278,554 C314,578 368,566 400,536"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.5" />
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,566 C95,590 170,602 250,608 C320,614 360,620 400,625"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,610 C95,632 170,646 250,651 C320,658 360,664 400,669"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,654 C95,674 170,691 250,694 C320,702 360,708 400,713"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.4" />
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,776 C95,782 175,799 250,785 C315,774 360,788 400,793"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.3" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M-10,815 C95,821 175,838 250,824 C315,813 360,827 400,832"
+        android:strokeColor="@color/lapormas_splash_wave"
+        android:strokeWidth="1.3" />
+</vector>

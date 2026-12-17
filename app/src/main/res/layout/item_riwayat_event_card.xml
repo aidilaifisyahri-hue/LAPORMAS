@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_lapormas_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <FrameLayout
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_lapormas_icon_box_blue">
+
+            <ImageView
+                android:id="@+id/riwayatEventCatIcon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                tools:src="@drawable/ic_jenis_erupsi" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/riwayatEventTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/lapormas_ink_primary"
+                android:textSize="14.5sp"
+                android:textStyle="bold"
+                tools:text="Erupsi Eksplosif Puncak" />
+
+            <TextView
+                android:id="@+id/riwayatEventDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="sans-serif"
+                android:textColor="@color/lapormas_ink_muted"
+                android:textSize="12.5sp"
+                tools:text="Oktober 2010" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/riwayatEventDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="sans-serif"
+        android:lineSpacingMultiplier="1.35"
+        android:textColor="@color/lapormas_ink_secondary"
+        android:textSize="13sp"
+        tools:text="Awan panas meluncur sejauh 12 km ke arah lereng selatan." />
+
+    <LinearLayout
+        android:id="@+id/riwayatEventSourcePill"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_detail_advice_box"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="5dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_book_source" />
+
+        <TextView
+            android:id="@+id/riwayatEventSourceCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/lapormas_cta_blue"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            tools:text="3 sumber" />
+    </LinearLayout>
+</LinearLayout>

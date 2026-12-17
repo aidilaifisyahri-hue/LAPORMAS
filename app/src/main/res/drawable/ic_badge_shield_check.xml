@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="14dp"
+    android:height="14dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,3L5,6V11.5C5,16.2 8,20.2 12,21.5C16,20.2 19,16.2 19,11.5V6L12,3Z"
+        android:strokeColor="@color/lapormas_badge_verified_fg"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9.5,12L11.3,13.8L14.8,10.2"
+        android:strokeColor="@color/lapormas_badge_verified_fg"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2" />
+</vector>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:labelFor="@+id/inputEditProfileName"
+        android:text="@string/auth_name_label"
+        android:textColor="@color/siaga_ink_primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/inputEditProfileName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_siaga_status_card"
+        android:hint="@string/auth_name_hint"
+        android:inputType="textPersonName|textCapWords"
+        android:minHeight="48dp"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="10dp"
+        android:textColor="@color/siaga_ink_primary"
+        android:textColorHint="@color/siaga_ink_muted"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:labelFor="@+id/inputEditProfilePhone"
+        android:text="@string/auth_phone_label"
+        android:textColor="@color/siaga_ink_primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/inputEditProfilePhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_siaga_status_card"
+        android:hint="@string/auth_phone_hint"
+        android:inputType="phone"
+        android:minHeight="48dp"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="10dp"
+        android:textColor="@color/siaga_ink_primary"
+        android:textColorHint="@color/siaga_ink_muted"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/editProfileError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/siaga_error_ink"
+        android:textSize="13sp"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lapormas_splash_navy_dark"
+    android:clipChildren="false"
+    tools:context=".activities.SplashActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/splashContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingHorizontal="20dp">
+
+        <!-- Centered multi-stage brand lockup -->
+        <FrameLayout
+            android:id="@+id/brandGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            app:layout_constraintBottom_toTopOf="@id/statusContainer"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.52">
+
+            <com.example.siaga.views.LaporMasLogoView
+                android:id="@+id/laporMasLogoView"
+                android:layout_width="104dp"
+                android:layout_height="72dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/splash_logo_cd" />
+
+            <LinearLayout
+                android:id="@+id/wordmarkGroup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:alpha="0"
+                android:orientation="vertical"
+                tools:alpha="1"
+                tools:translationX="56dp">
+
+                <TextView
+                    android:id="@+id/wordmarkTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="-0.02"
+                    android:maxLines="1"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    tools:text="LaporMas"
+                    tools:textColor="@color/white" />
+
+                <TextView
+                    android:id="@+id/tagline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.14"
+                    android:maxLines="1"
+                    android:text="@string/lapormas_brand_tagline"
+                    android:textColor="@color/lapormas_splash_tagline"
+                    android:textSize="9.5sp" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Error/Accessibility Live Status Region -->
+        <FrameLayout
+            android:id="@+id/statusContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:layout_constraintBottom_toTopOf="@id/versionLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintWidth_max="360dp">
+
+            <View
+                android:id="@+id/loadingPanel"
+                android:layout_width="1dp"
+                android:layout_height="1dp"
+                android:layout_gravity="center"
+                android:accessibilityLiveRegion="polite"
+                android:alpha="0"
+                android:contentDescription="@string/splash_status_checking" />
+
+            <LinearLayout
+                android:id="@+id/errorPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="assertive"
+                android:background="@drawable/bg_siaga_error_card"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:visibility="gone"
+                tools:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_status_warning" />
+
+                    <TextView
+                        android:id="@+id/errorTitle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/splash_error_title"
+                        android:textColor="@color/siaga_error_ink"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/errorMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/splash_error_fallback"
+                    android:textColor="@color/siaga_error_ink"
+                    android:textSize="14sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/retryButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:focusable="true"
+                    android:minHeight="48dp"
+                    android:text="@string/splash_error_retry"
+                    android:textAllCaps="false"
+                    android:textColor="@color/siaga_on_button_primary"
+                    android:textSize="14sp"
+                    app:backgroundTint="@color/siaga_button_primary"
+                    app:cornerRadius="12dp" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/versionLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/lapormas_splash_tagline"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Versi 1.0" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Phase 3 expanding royal blue circle zoom -->
+    <View
+        android:id="@+id/splashBlueZoomCircle"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center"
+        android:alpha="0"
+        android:background="@drawable/bg_splash_royal_circle"
+        android:importantForAccessibility="no"
+        android:visibility="invisible" />
+
+    <!-- Full-viewport Shared Element surface handed off to MainActivity's heroReportCard -->
+    <View
+        android:id="@+id/splashBlueHeroOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0"
+        android:background="@color/lapormas_splash_royal_blue"
+        android:importantForAccessibility="no"
+        android:transitionName="lapormas_hero_card"
+        android:visibility="invisible" />
+
+</FrameLayout>

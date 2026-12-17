@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Siaga.Splash" parent="Theme.Siaga">
+        <item name="android:windowSplashScreenBackground">@color/siaga_surface</item>
+    </style>
+</resources>

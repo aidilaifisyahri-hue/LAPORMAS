@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/pickCoordHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/map_pick_hint"
+        android:textColor="@color/siaga_ink_secondary"
+        android:textSize="13sp" />
+
+    <com.example.siaga.views.SiagaDisasterMapView
+        android:id="@+id/pickCoordMapView"
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:layout_marginTop="10dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPickZoomOut"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/map_zoom_out_desc"
+            android:focusable="true"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:text="-"
+            android:textColor="@color/siaga_ink_primary" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPickZoomIn"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:contentDescription="@string/map_zoom_in_desc"
+            android:focusable="true"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:text="+"
+            android:textColor="@color/siaga_ink_primary" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/pickCoordPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/siaga_ink_primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<resources>
+    <style name="Base.Theme.Siaga" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/siaga_brand</item>
+        <item name="colorOnPrimary">@color/siaga_on_brand</item>
+        <item name="colorSurface">@color/siaga_surface</item>
+        <item name="colorOnSurface">@color/siaga_ink_primary</item>
+        <item name="android:windowBackground">@color/siaga_surface</item>
+    </style>
+</resources>

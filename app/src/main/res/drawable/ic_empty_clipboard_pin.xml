@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,18H19C16.8,18 15,19.8 15,22V56C15,58.2 16.8,60 19,60H44"
+        android:strokeColor="@color/lapormas_brand_blue"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,18H49C51.2,18 53,19.8 53,22V41"
+        android:strokeColor="@color/lapormas_brand_blue"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26,13H42C43.1,13 44,13.9 44,15V20C44,21.1 43.1,22 42,22H26C24.9,22 24,21.1 24,20V15C24,13.9 24.9,13 26,13Z"
+        android:strokeColor="@color/lapormas_brand_blue"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23,31H44"
+        android:strokeColor="@color/lapormas_brand_blue"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23,39H38"
+        android:strokeColor="#93C5FD"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23,47H34"
+        android:strokeColor="#93C5FD"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="@color/lapormas_surface"
+        android:pathData="M48,51m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0"
+        android:strokeColor="@color/lapormas_brand_blue"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="@color/lapormas_brand_blue"
+        android:pathData="M48,44.5C45.5,44.5 43.5,46.4 43.5,48.8C43.5,52 48,56.8 48,56.8C48,56.8 52.5,52 52.5,48.8C52.5,46.4 50.5,44.5 48,44.5ZM48,50.5C47,50.5 46.2,49.7 46.2,48.7C46.2,47.7 47,46.9 48,46.9C49,46.9 49.8,47.7 49.8,48.7C49.8,49.7 49,50.5 48,50.5Z" />
+</vector>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="130dp"
+    android:viewportWidth="400"
+    android:viewportHeight="130">
+    <!-- Subtle tech glow circles -->
+    <path
+        android:fillColor="#1A38BDF8"
+        android:pathData="M210,65m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0" />
+    <path
+        android:fillColor="#1260A5FA"
+        android:pathData="M335,44m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0" />
+    <!-- Laptop silhouette center-right -->
+    <path
+        android:fillColor="#2638BDF8"
+        android:pathData="M180,32H252A6,6 0,0 1,258 38V82A6,6 0,0 1,252 88H180A6,6 0,0 1,174 82V38A6,6 0,0 1,180 32Z"
+        android:strokeColor="#667DD3FC"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#337DD3FC"
+        android:pathData="M164,90H268L274,97H158L164,90Z" />
+    <!-- Code lines inside laptop -->
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M188,46H226V50H188ZM188,55H242V58H188ZM194,63H234V66H194ZM188,71H218V74H188Z" />
+    <!-- Angle brackets left -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M138,34L130,42L138,50M148,32L142,52M152,34L160,42L152,50"
+        android:strokeColor="#807DD3FC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4" />
+    <!-- Curly braces & code tags right -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M292,28C287,28 286,32 286,37C286,41 283,43 280,43C283,43 286,45 286,49C286,54 287,58 292,58"
+        android:strokeColor="#9938BDF8"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M304,28C309,28 310,32 310,37C310,41 313,43 316,43C313,43 310,45 310,49C310,54 309,58 304,58"
+        android:strokeColor="#9938BDF8"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+    <!-- Terminal / database nodes bottom-right -->
+    <path
+        android:fillColor="#4D38BDF8"
+        android:pathData="M346,74A4,4 0 1,1 346,82A4,4 0 1,1 346,74ZM312,92A3,3 0 1,1 312,98A3,3 0 1,1 312,92ZM370,40A3,3 0 1,1 370,46A3,3 0 1,1 370,40ZM116,96A2.5,2.5 0 1,1 116,101A2.5,2.5 0 1,1 116,96Z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M276,72L312,95L346,78L370,43"
+        android:strokeColor="#337DD3FC"
+        android:strokeWidth="1.2" />
+</vector>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif"
+            android:labelFor="@+id/inputReportTitle"
+            android:text="@string/form_field_title"
+            android:textColor="@color/siaga_ink_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/inputReportTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_siaga_status_card"
+            android:hint="@string/form_hint_title"
+            android:imeOptions="actionNext"
+            android:inputType="textCapSentences"
+            android:maxLength="150"
+            android:minHeight="48dp"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="10dp"
+            android:textColor="@color/siaga_ink_primary"
+            android:textColorHint="@color/siaga_ink_muted"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/errorReportTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/siaga_error_ink"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif"
+            android:labelFor="@+id/spinnerReportCategory"
+            android:text="@string/form_field_category"
+            android:textColor="@color/siaga_ink_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerReportCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_siaga_status_card"
+            android:minHeight="48dp"
+            android:paddingHorizontal="12dp" />
+
+        <TextView
+            android:id="@+id/errorReportCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/siaga_error_ink"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif"
+            android:labelFor="@+id/inputReportLocation"
+            android:text="@string/form_field_location"
+            android:textColor="@color/siaga_ink_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/inputReportLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_siaga_status_card"
+            android:hint="@string/form_hint_location"
+            android:imeOptions="actionNext"
+            android:inputType="textCapSentences"
+            android:maxLength="255"
+            android:minHeight="48dp"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="10dp"
+            android:textColor="@color/siaga_ink_primary"
+            android:textColorHint="@color/siaga_ink_muted"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnUseGpsLocationReport"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:focusable="true"
+                android:minHeight="48dp"
+                android:text="@string/gps_btn_fill_report"
+                android:textAllCaps="false"
+                android:textColor="@color/siaga_ink_primary"
+                android:textSize="13sp"
+                app:cornerRadius="10dp"
+                app:icon="@drawable/ic_gps_fixed"
+                app:iconTint="@color/siaga_brand"
+                app:strokeColor="@color/siaga_border"
+                app:strokeWidth="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPickMapReport"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:focusable="true"
+                android:minHeight="48dp"
+                android:text="@string/form_btn_pick_map"
+                android:textAllCaps="false"
+                android:textColor="@color/siaga_ink_primary"
+                android:textSize="13sp"
+                app:cornerRadius="10dp"
+                app:icon="@drawable/ic_nav_map"
+                app:iconTint="@color/siaga_brand"
+                app:strokeColor="@color/siaga_border"
+                app:strokeWidth="1dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/reportCoordsPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/siaga_ink_muted"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/errorReportLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/siaga_error_ink"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif"
+            android:labelFor="@+id/inputReportTime"
+            android:text="@string/form_field_time"
+            android:textColor="@color/siaga_ink_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/inputReportTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_siaga_status_card"
+            android:hint="@string/form_hint_time"
+            android:imeOptions="actionNext"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="10dp"
+            android:textColor="@color/siaga_ink_primary"
+            android:textColorHint="@color/siaga_ink_muted"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif"
+            android:labelFor="@+id/inputReportDesc"
+            android:text="@string/form_field_desc"
+            android:textColor="@color/siaga_ink_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/inputReportDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_siaga_status_card"
+            android:gravity="top|start"
+            android:hint="@string/form_hint_desc"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minHeight="96dp"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="10dp"
+            android:textColor="@color/siaga_ink_primary"
+            android:textColorHint="@color/siaga_ink_muted"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/errorReportDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/siaga_error_ink"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif"
+            android:text="@string/form_field_photos"
+            android:textColor="@color/siaga_ink_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPickReportPhotos"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:focusable="true"
+            android:minHeight="48dp"
+            android:text="@string/form_btn_pick_photos"
+            android:textAllCaps="false"
+            android:textColor="@color/siaga_ink_primary"
+            android:textSize="13sp"
+            app:cornerRadius="10dp"
+            app:icon="@drawable/ic_camera_photo"
+            app:iconTint="@color/siaga_brand"
+            app:strokeColor="@color/siaga_border"
+            app:strokeWidth="1dp" />
+
+        <TextView
+            android:id="@+id/reportPhotosPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/form_photos_empty"
+            android:textColor="@color/siaga_ink_muted"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/lapormas_badge_verified_bg" />
+    <stroke
+        android:width="1.4dp"
+        android:color="@color/lapormas_cta_blue" />
+    <corners android:radius="20dp" />
+</shape>
